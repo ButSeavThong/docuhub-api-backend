@@ -34,7 +34,9 @@ public class StudentDetail {
 
     private Boolean isStudent;
 
-    STATUS status;
+    @Enumerated(EnumType.STRING)  // <-- Add this annotation
+    @Column(nullable = false)
+    private STATUS status;
 
     @Column(nullable = true, length = 3000)
     String reason;
